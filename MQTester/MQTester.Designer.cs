@@ -840,7 +840,7 @@
             Controls.Add(lblLog);
             Controls.Add(txtLog);
             Controls.Add(statusStrip);
-            FormBorderStyle = FormBorderStyle.SizableToolWindow;
+            FormBorderStyle = FormBorderStyle.Sizable;
             MinimumSize = new Size(1216, 700);
             Name = "MQTester";
             Text = "IBM MQ Tester";
