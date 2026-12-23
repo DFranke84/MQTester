@@ -23,7 +23,11 @@ A small Windows desktop tool for testing **IBM MQ** queues: send messages, brows
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) to build (or the .NET 8 Desktop Runtime to run a framework-dependent build)
 - Network access to an IBM MQ queue manager with a server-connection (SVRCONN) channel. No IBM MQ client install is needed, because the app uses IBM's managed .NET client from NuGet (`IBMMQDotnetClient`).
 
-## Quick start
+## Download
+
+Get the latest zip from the [Releases page](https://github.com/DFranke84/MQTester/releases/latest), unpack it and double-click `MQTester.exe`. Nothing to install (Windows 10 or 11, 64-bit). On first run it creates `appsettings.json` next to the `.exe`; edit that to add your queue managers, then restart the app.
+
+## Build from source
 
 ```bash
 git clone https://github.com/DFranke84/MQTester.git
